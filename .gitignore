@@ -7,7 +7,7 @@
 *.kicad_pcb-bak
 *-save.kicad_sch
 *-save.kicad_pcb
-PAM pcb files-backup
+*PAM pcb files-backups/
 
 # Auto-generated
 fp-info-cache
