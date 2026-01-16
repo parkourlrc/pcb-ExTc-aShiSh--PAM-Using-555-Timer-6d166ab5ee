@@ -1,0 +1,13 @@
+# KiCad backup and temp files
+*.bak
+*.tmp
+*.swp
+*.bck
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*-save.kicad_sch
+*-save.kicad_pcb
+PAM pcb files-backup
+
+# Auto-generated
+fp-info-cache
